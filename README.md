@@ -1,4 +1,4 @@
-# A50-FOD-AOSP
+# A50-UDFPS-AOSP
 
 Research on the in-display fingerprint (Egis ET713) of the Samsung Galaxy A50 (SM-A505F, a50dd) on AOSP-based ROMs.
 
@@ -68,6 +68,12 @@ The Releases page holds the larger files:
 
 - `fp-logs-filtered.zip`: filtered logs from the LineageOS 23.2 tests
 - `device-overlays.zip`: two overlays copied from the device, for comparison
+
+## Related
+
+- Flashable ROM zips for the A50: https://github.com/ibralyam/A50-ROM
+- Hybrid TWRP for the A50: https://github.com/ibralyam/TWRP-A50
+- Profile and all projects: https://github.com/ibralyam
 
 ## Help
 
