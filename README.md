@@ -71,31 +71,3 @@ A50-UDFPS-AOSP/
 │   └── TEMPLATE.md                   : Format template for new test entries
 ├── CONTRIBUTING.md                   : How to submit a result
 └── README.md                         : Matrix, preview & quick entry point
-
-## Documents
-
-| File | What it covers |
-| --- | --- |
-| [docs/INVESTIGATION.md](docs/INVESTIGATION.md) | Full report for LineageOS 23.2 |
-| [docs/PROCA_FIVE_TEST_PLAN.md](docs/PROCA_FIVE_TEST_PLAN.md) | The one open lead, step by step |
-| [docs/vendor_structure.md](docs/vendor_structure.md) | File tree of the A505f vendor image |
-| [overlay/README.md](overlay/README.md) | The UDFPS overlay APK |
-| [results/TEMPLATE.md](results/TEMPLATE.md) | Format for a new test |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How to send a result |
-
-## Releases
-
-The Releases page holds the larger files:
-
-- `fp-logs-filtered.zip`: filtered logs from the LineageOS 23.2 tests
-- `device-overlays.zip`: two overlays copied from the device, for comparison
-
-## Related
-
-- Flashable ROM zips for the A50: https://github.com/ibralyam/A50-ROM
-- Hybrid TWRP for the A50: https://github.com/ibralyam/TWRP-A50
-- Profile and all projects: https://github.com/ibralyam
-
-## Help
-
-Telegram: https://t.me/ibralyam
