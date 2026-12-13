@@ -55,7 +55,7 @@ A50-UDFPS-AOSP/
 │   │   │   ├── fp13_b.txt
 │   │   │   ├── fp14.txt
 │   │   │   ├── fp15.txt
-   │   │   ├── fp16.txt
+│   │   │   ├── fp16.txt
 │   │   │   ├── fp17.txt
 │   │   │   ├── fp18.txt
 │   │   │   ├── fp19.txt
@@ -71,7 +71,6 @@ A50-UDFPS-AOSP/
 │   └── TEMPLATE.md                   : Format template for new test entries
 ├── CONTRIBUTING.md                   : How to submit a result
 └── README.md                         : Matrix, preview & quick entry point
-```
 
 ## Documents
 
