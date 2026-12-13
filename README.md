@@ -71,6 +71,7 @@ A50-UDFPS-AOSP/
 │   └── TEMPLATE.md                   : Format template for new test entries
 ├── CONTRIBUTING.md                   : How to submit a result
 └── README.md                         : Matrix, preview & quick entry point
+```
 
 ## Documents
 
